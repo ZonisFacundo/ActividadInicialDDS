@@ -1,0 +1,16 @@
+
+
+import cliente.Cliente;
+import plan.PlanComercio;
+
+public class Comercio extends Cliente {
+
+   public int NumeroDeDispositivos; 
+
+   public int NumeroDeDispositivos(){
+    return NumeroDeDispositivos;
+   }
+public Comercio() {
+        this.planActual = new PlanComercio(NumeroDeDispositivos); 
+    }
+}

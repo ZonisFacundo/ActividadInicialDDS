@@ -1,0 +1,12 @@
+
+
+import cliente.Cliente;
+import plan.PlanHogar;
+
+public class Hogar extends Cliente {
+
+
+public Hogar() {
+        this.planActual = new PlanHogar(); 
+    }
+}
